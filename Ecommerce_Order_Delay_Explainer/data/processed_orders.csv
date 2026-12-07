@@ -1,0 +1,141 @@
+order_id,customer_id,customer_name,customer_email,city,courier,tracking_id,product_name,order_amount,payment_status,order_date,promised_date,delivered_date,delivery_status,delay_days,delay_reason,delay_category,last_updated
+ORD0001,CUST0001,Customer 001,,Bangalore,DTDC,TRK000001,Mobile,625,Paid,2026-11-16,2026-11-21,2026-11-20,Early,-1,No delay,Other,2026-12-07
+ORD0002,CUST0002,Customer 002,,Mumbai,Delhivery,TRK000002,Headphones,750,Paid,2026-11-17,2026-11-22,2026-11-22,On-time,0,No delay,Other,2026-12-07
+ORD0003,CUST0003,Customer 003,,Hyderabad,India Post,TRK000003,Keyboard,875,COD,2026-11-18,2026-11-23,2026-11-24,Delayed,1,Incorrect delivery address,Address Issue,2026-12-07
+ORD0004,CUST0004,Customer 004,,Delhi,Ecom Express,TRK000004,Smart Watch,1000,Paid,2026-11-19,2026-11-24,2026-11-26,Delayed,2,Warehouse processing delay,Warehouse Processing,2026-12-07
+ORD0005,CUST0005,Customer 005,,Chennai,Blue Dart,TRK000005,Laptop,1125,Paid,2026-11-20,2026-11-25,2026-11-28,Delayed,3,Product inventory shortage,Inventory Issue,2026-12-07
+ORD0006,CUST0006,Customer 006,,Bangalore,DTDC,TRK000006,Mobile,1250,COD,2026-11-21,2026-11-26,2026-11-29,Delayed,3,Customer unavailable during delivery,Customer Unavailable,2026-12-07
+ORD0007,CUST0007,Customer 007,,Mumbai,Delhivery,TRK000007,Headphones,1375,Paid,2026-11-22,2026-11-20,,Overdue,17,Heavy rain affected transportation,Weather,2026-12-07
+ORD0008,CUST0008,Customer 008,,Hyderabad,India Post,TRK000008,Keyboard,1500,Paid,2026-11-23,2026-12-20,,Pending,0,Shipment is in transit,Other,2026-12-07
+ORD0009,CUST0009,Customer 009,,Delhi,Ecom Express,TRK000009,Smart Watch,1625,COD,2026-11-24,2026-11-29,2026-11-28,Early,-1,No delay,Other,2026-12-07
+ORD0010,CUST0010,Customer 010,,Chennai,Blue Dart,TRK000010,Laptop,1750,Paid,2026-11-25,2026-11-30,2026-11-28,Early,-2,No delay,Other,2026-12-07
+ORD0011,CUST0011,Customer 011,,Bangalore,DTDC,TRK000011,Mobile,1875,Paid,2026-11-26,2026-12-01,2026-11-30,Early,-1,No delay,Other,2026-12-07
+ORD0012,CUST0012,Customer 012,,Mumbai,Delhivery,TRK000012,Headphones,2000,COD,2026-11-27,2026-12-02,2026-12-02,On-time,0,No delay,Other,2026-12-07
+ORD0013,CUST0013,Customer 013,,Hyderabad,India Post,TRK000013,Keyboard,2125,Paid,2026-11-28,2026-12-03,2026-12-04,Delayed,1,Customer unavailable during delivery,Customer Unavailable,2026-12-07
+ORD0014,CUST0014,Customer 014,,Delhi,Ecom Express,TRK000014,Smart Watch,2250,Paid,2026-11-29,2026-12-04,2026-12-06,Delayed,2,Heavy rain affected transportation,Weather,2026-12-07
+ORD0015,CUST0015,Customer 015,,Chennai,Blue Dart,TRK000015,Laptop,2375,COD,2026-11-30,2026-12-05,2026-12-08,Delayed,3,Traffic congestion on delivery route,Traffic,2026-12-07
+ORD0016,CUST0016,Customer 016,,Bangalore,DTDC,TRK000016,Mobile,2500,Paid,2026-12-01,2026-12-06,2026-12-09,Delayed,3,Courier delivery capacity shortage,Courier Capacity,2026-12-07
+ORD0017,CUST0017,Customer 017,,Mumbai,Delhivery,TRK000017,Headphones,2625,Paid,2026-12-02,2026-11-20,,Overdue,17,Incorrect delivery address,Address Issue,2026-12-07
+ORD0018,CUST0018,Customer 018,,Hyderabad,India Post,TRK000018,Keyboard,2750,COD,2026-12-03,2026-12-20,,Pending,0,Shipment is in transit,Other,2026-12-07
+ORD0019,CUST0019,Customer 019,,Delhi,Ecom Express,TRK000019,Smart Watch,2875,Paid,2026-12-04,2026-12-09,2026-12-08,Early,-1,No delay,Other,2026-12-07
+ORD0020,CUST0020,Customer 020,,Chennai,Blue Dart,TRK000020,Laptop,3000,Paid,2026-11-15,2026-11-20,2026-11-18,Early,-2,No delay,Other,2026-12-07
+ORD0021,CUST0021,Customer 021,,Bangalore,DTDC,TRK000021,Mobile,3125,COD,2026-11-16,2026-11-21,2026-11-20,Early,-1,No delay,Other,2026-12-07
+ORD0022,CUST0022,Customer 022,,Mumbai,Delhivery,TRK000022,Headphones,3250,Paid,2026-11-17,2026-11-22,2026-11-22,On-time,0,No delay,Other,2026-12-07
+ORD0023,CUST0023,Customer 023,,Hyderabad,India Post,TRK000023,Keyboard,3375,Paid,2026-11-18,2026-11-23,2026-11-24,Delayed,1,Courier delivery capacity shortage,Courier Capacity,2026-12-07
+ORD0024,CUST0024,Customer 024,,Delhi,Ecom Express,TRK000024,Smart Watch,3500,COD,2026-11-19,2026-11-24,2026-11-26,Delayed,2,Incorrect delivery address,Address Issue,2026-12-07
+ORD0025,CUST0025,Customer 025,,Chennai,Blue Dart,TRK000025,Laptop,3625,Paid,2026-11-20,2026-11-25,2026-11-28,Delayed,3,Warehouse processing delay,Warehouse Processing,2026-12-07
+ORD0026,CUST0026,Customer 026,,Bangalore,DTDC,TRK000026,Mobile,3750,Paid,2026-11-21,2026-11-26,2026-11-29,Delayed,3,Product inventory shortage,Inventory Issue,2026-12-07
+ORD0027,CUST0027,Customer 027,,Mumbai,Delhivery,TRK000027,Headphones,3875,COD,2026-11-22,2026-11-20,,Overdue,17,Customer unavailable during delivery,Customer Unavailable,2026-12-07
+ORD0028,CUST0028,Customer 028,,Hyderabad,India Post,TRK000028,Keyboard,4000,Paid,2026-11-23,2026-12-20,,Pending,0,Shipment is in transit,Other,2026-12-07
+ORD0029,CUST0029,Customer 029,,Delhi,Ecom Express,TRK000029,Smart Watch,4125,Paid,2026-11-24,2026-11-29,2026-11-28,Early,-1,No delay,Other,2026-12-07
+ORD0030,CUST0030,Customer 030,,Chennai,Blue Dart,TRK000030,Laptop,4250,COD,2026-11-25,2026-11-30,2026-11-28,Early,-2,No delay,Other,2026-12-07
+ORD0031,CUST0031,Customer 031,,Bangalore,DTDC,TRK000031,Mobile,4375,Paid,2026-11-26,2026-12-01,2026-11-30,Early,-1,No delay,Other,2026-12-07
+ORD0032,CUST0032,Customer 032,,Mumbai,Delhivery,TRK000032,Headphones,4500,Paid,2026-11-27,2026-12-02,2026-12-02,On-time,0,No delay,Other,2026-12-07
+ORD0033,CUST0033,Customer 033,,Hyderabad,India Post,TRK000033,Keyboard,4625,COD,2026-11-28,2026-12-03,2026-12-04,Delayed,1,Product inventory shortage,Inventory Issue,2026-12-07
+ORD0034,CUST0034,Customer 034,,Delhi,Ecom Express,TRK000034,Smart Watch,4750,Paid,2026-11-29,2026-12-04,2026-12-06,Delayed,2,Customer unavailable during delivery,Customer Unavailable,2026-12-07
+ORD0035,CUST0035,Customer 035,,Chennai,Blue Dart,TRK000035,Laptop,4875,Paid,2026-11-30,2026-12-05,2026-12-08,Delayed,3,Heavy rain affected transportation,Weather,2026-12-07
+ORD0036,CUST0036,Customer 036,,Bangalore,DTDC,TRK000036,Mobile,5000,COD,2026-12-01,2026-12-06,2026-12-09,Delayed,3,Traffic congestion on delivery route,Traffic,2026-12-07
+ORD0037,CUST0037,Customer 037,,Mumbai,Delhivery,TRK000037,Headphones,5125,Paid,2026-12-02,2026-11-20,,Overdue,17,Courier delivery capacity shortage,Courier Capacity,2026-12-07
+ORD0038,CUST0038,Customer 038,,Hyderabad,India Post,TRK000038,Keyboard,5250,Paid,2026-12-03,2026-12-20,,Pending,0,Shipment is in transit,Other,2026-12-07
+ORD0039,CUST0039,Customer 039,,Delhi,Ecom Express,TRK000039,Smart Watch,5375,COD,2026-12-04,2026-12-09,2026-12-08,Early,-1,No delay,Other,2026-12-07
+ORD0040,CUST0040,Customer 040,,Chennai,Blue Dart,TRK000040,Laptop,5500,Paid,2026-11-15,2026-11-20,2026-11-18,Early,-2,No delay,Other,2026-12-07
+ORD0041,CUST0041,Customer 041,,Bangalore,DTDC,TRK000041,Mobile,5625,Paid,2026-11-16,2026-11-21,2026-11-20,Early,-1,No delay,Other,2026-12-07
+ORD0042,CUST0042,Customer 042,,Mumbai,Delhivery,TRK000042,Headphones,5750,COD,2026-11-17,2026-11-22,2026-11-22,On-time,0,No delay,Other,2026-12-07
+ORD0043,CUST0043,Customer 043,,Hyderabad,India Post,TRK000043,Keyboard,5875,Paid,2026-11-18,2026-11-23,2026-11-24,Delayed,1,Traffic congestion on delivery route,Traffic,2026-12-07
+ORD0044,CUST0044,Customer 044,,Delhi,Ecom Express,TRK000044,Smart Watch,6000,Paid,2026-11-19,2026-11-24,2026-11-26,Delayed,2,Courier delivery capacity shortage,Courier Capacity,2026-12-07
+ORD0045,CUST0045,Customer 045,,Chennai,Blue Dart,TRK000045,Laptop,6125,COD,2026-11-20,2026-11-25,2026-11-28,Delayed,3,Incorrect delivery address,Address Issue,2026-12-07
+ORD0046,CUST0046,Customer 046,,Bangalore,DTDC,TRK000046,Mobile,6250,Paid,2026-11-21,2026-11-26,2026-11-29,Delayed,3,Warehouse processing delay,Warehouse Processing,2026-12-07
+ORD0047,CUST0047,Customer 047,,Mumbai,Delhivery,TRK000047,Headphones,6375,Paid,2026-11-22,2026-11-20,,Overdue,17,Product inventory shortage,Inventory Issue,2026-12-07
+ORD0048,CUST0048,Customer 048,,Hyderabad,India Post,TRK000048,Keyboard,6500,COD,2026-11-23,2026-12-20,,Pending,0,Shipment is in transit,Other,2026-12-07
+ORD0049,CUST0049,Customer 049,,Delhi,Ecom Express,TRK000049,Smart Watch,6625,Paid,2026-11-24,2026-11-29,2026-11-28,Early,-1,No delay,Other,2026-12-07
+ORD0050,CUST0050,Customer 050,,Chennai,Blue Dart,TRK000050,Laptop,6750,Paid,2026-11-25,2026-11-30,2026-11-28,Early,-2,No delay,Other,2026-12-07
+ORD0051,CUST0051,Customer 051,,Bangalore,DTDC,TRK000051,Mobile,6875,COD,2026-11-26,2026-12-01,2026-11-30,Early,-1,No delay,Other,2026-12-07
+ORD0052,CUST0052,Customer 052,,Mumbai,Delhivery,TRK000052,Headphones,7000,Paid,2026-11-27,2026-12-02,2026-12-02,On-time,0,No delay,Other,2026-12-07
+ORD0053,CUST0053,Customer 053,,Hyderabad,India Post,TRK000053,Keyboard,7125,Paid,2026-11-28,2026-12-03,2026-12-04,Delayed,1,Warehouse processing delay,Warehouse Processing,2026-12-07
+ORD0054,CUST0054,Customer 054,,Delhi,Ecom Express,TRK000054,Smart Watch,7250,COD,2026-11-29,2026-12-04,2026-12-06,Delayed,2,Product inventory shortage,Inventory Issue,2026-12-07
+ORD0055,CUST0055,Customer 055,,Chennai,Blue Dart,TRK000055,Laptop,7375,Paid,2026-11-30,2026-12-05,2026-12-08,Delayed,3,Customer unavailable during delivery,Customer Unavailable,2026-12-07
+ORD0056,CUST0056,Customer 056,,Bangalore,DTDC,TRK000056,Mobile,7500,Paid,2026-12-01,2026-12-06,2026-12-09,Delayed,3,Heavy rain affected transportation,Weather,2026-12-07
+ORD0057,CUST0057,Customer 057,,Mumbai,Delhivery,TRK000057,Headphones,7625,COD,2026-12-02,2026-11-20,,Overdue,17,Traffic congestion on delivery route,Traffic,2026-12-07
+ORD0058,CUST0058,Customer 058,,Hyderabad,India Post,TRK000058,Keyboard,7750,Paid,2026-12-03,2026-12-20,,Pending,0,Shipment is in transit,Other,2026-12-07
+ORD0059,CUST0059,Customer 059,,Delhi,Ecom Express,TRK000059,Smart Watch,7875,Paid,2026-12-04,2026-12-09,2026-12-08,Early,-1,No delay,Other,2026-12-07
+ORD0060,CUST0060,Customer 060,,Chennai,Blue Dart,TRK000060,Laptop,8000,COD,2026-11-15,2026-11-20,2026-11-18,Early,-2,No delay,Other,2026-12-07
+ORD0061,CUST0061,Customer 061,,Bangalore,DTDC,TRK000061,Mobile,8125,Paid,2026-11-16,2026-11-21,2026-11-20,Early,-1,No delay,Other,2026-12-07
+ORD0062,CUST0062,Customer 062,,Mumbai,Delhivery,TRK000062,Headphones,8250,Paid,2026-11-17,2026-11-22,2026-11-22,On-time,0,No delay,Other,2026-12-07
+ORD0063,CUST0063,Customer 063,,Hyderabad,India Post,TRK000063,Keyboard,8375,COD,2026-11-18,2026-11-23,2026-11-24,Delayed,1,Heavy rain affected transportation,Weather,2026-12-07
+ORD0064,CUST0064,Customer 064,,Delhi,Ecom Express,TRK000064,Smart Watch,8500,Paid,2026-11-19,2026-11-24,2026-11-26,Delayed,2,Traffic congestion on delivery route,Traffic,2026-12-07
+ORD0065,CUST0065,Customer 065,,Chennai,Blue Dart,TRK000065,Laptop,8625,Paid,2026-11-20,2026-11-25,2026-11-28,Delayed,3,Courier delivery capacity shortage,Courier Capacity,2026-12-07
+ORD0066,CUST0066,Customer 066,,Bangalore,DTDC,TRK000066,Mobile,8750,COD,2026-11-21,2026-11-26,2026-11-29,Delayed,3,Incorrect delivery address,Address Issue,2026-12-07
+ORD0067,CUST0067,Customer 067,,Mumbai,Delhivery,TRK000067,Headphones,8875,Paid,2026-11-22,2026-11-20,,Overdue,17,Warehouse processing delay,Warehouse Processing,2026-12-07
+ORD0068,CUST0068,Customer 068,,Hyderabad,India Post,TRK000068,Keyboard,9000,Paid,2026-11-23,2026-12-20,,Pending,0,Shipment is in transit,Other,2026-12-07
+ORD0069,CUST0069,Customer 069,,Delhi,Ecom Express,TRK000069,Smart Watch,9125,COD,2026-11-24,2026-11-29,2026-11-28,Early,-1,No delay,Other,2026-12-07
+ORD0070,CUST0070,Customer 070,,Chennai,Blue Dart,TRK000070,Laptop,9250,Paid,2026-11-25,2026-11-30,2026-11-28,Early,-2,No delay,Other,2026-12-07
+ORD0071,CUST0071,Customer 071,,Bangalore,DTDC,TRK000071,Mobile,9375,Paid,2026-11-26,2026-12-01,2026-11-30,Early,-1,No delay,Other,2026-12-07
+ORD0072,CUST0072,Customer 072,,Mumbai,Delhivery,TRK000072,Headphones,9500,COD,2026-11-27,2026-12-02,2026-12-02,On-time,0,No delay,Other,2026-12-07
+ORD0073,CUST0073,Customer 073,,Hyderabad,India Post,TRK000073,Keyboard,9625,Paid,2026-11-28,2026-12-03,2026-12-04,Delayed,1,Incorrect delivery address,Address Issue,2026-12-07
+ORD0074,CUST0074,Customer 074,,Delhi,Ecom Express,TRK000074,Smart Watch,9750,Paid,2026-11-29,2026-12-04,2026-12-06,Delayed,2,Warehouse processing delay,Warehouse Processing,2026-12-07
+ORD0075,CUST0075,Customer 075,,Chennai,Blue Dart,TRK000075,Laptop,9875,COD,2026-11-30,2026-12-05,2026-12-08,Delayed,3,Product inventory shortage,Inventory Issue,2026-12-07
+ORD0076,CUST0076,Customer 076,,Bangalore,DTDC,TRK000076,Mobile,10000,Paid,2026-12-01,2026-12-06,2026-12-09,Delayed,3,Customer unavailable during delivery,Customer Unavailable,2026-12-07
+ORD0077,CUST0077,Customer 077,,Mumbai,Delhivery,TRK000077,Headphones,10125,Paid,2026-12-02,2026-11-20,,Overdue,17,Heavy rain affected transportation,Weather,2026-12-07
+ORD0078,CUST0078,Customer 078,,Hyderabad,India Post,TRK000078,Keyboard,10250,COD,2026-12-03,2026-12-20,,Pending,0,Shipment is in transit,Other,2026-12-07
+ORD0079,CUST0079,Customer 079,,Delhi,Ecom Express,TRK000079,Smart Watch,10375,Paid,2026-12-04,2026-12-09,2026-12-08,Early,-1,No delay,Other,2026-12-07
+ORD0080,CUST0080,Customer 080,,Chennai,Blue Dart,TRK000080,Laptop,500,Paid,2026-11-15,2026-11-20,2026-11-18,Early,-2,No delay,Other,2026-12-07
+ORD0081,CUST0081,Customer 081,,Bangalore,DTDC,TRK000081,Mobile,625,COD,2026-11-16,2026-11-21,2026-11-20,Early,-1,No delay,Other,2026-12-07
+ORD0082,CUST0082,Customer 082,,Mumbai,Delhivery,TRK000082,Headphones,750,Paid,2026-11-17,2026-11-22,2026-11-22,On-time,0,No delay,Other,2026-12-07
+ORD0083,CUST0083,Customer 083,,Hyderabad,India Post,TRK000083,Keyboard,875,Paid,2026-11-18,2026-11-23,2026-11-24,Delayed,1,Customer unavailable during delivery,Customer Unavailable,2026-12-07
+ORD0084,CUST0084,Customer 084,,Delhi,Ecom Express,TRK000084,Smart Watch,1000,COD,2026-11-19,2026-11-24,2026-11-26,Delayed,2,Heavy rain affected transportation,Weather,2026-12-07
+ORD0085,CUST0085,Customer 085,,Chennai,Blue Dart,TRK000085,Laptop,1125,Paid,2026-11-20,2026-11-25,2026-11-28,Delayed,3,Traffic congestion on delivery route,Traffic,2026-12-07
+ORD0086,CUST0086,Customer 086,,Bangalore,DTDC,TRK000086,Mobile,1250,Paid,2026-11-21,2026-11-26,2026-11-29,Delayed,3,Courier delivery capacity shortage,Courier Capacity,2026-12-07
+ORD0087,CUST0087,Customer 087,,Mumbai,Delhivery,TRK000087,Headphones,1375,COD,2026-11-22,2026-11-20,,Overdue,17,Incorrect delivery address,Address Issue,2026-12-07
+ORD0088,CUST0088,Customer 088,,Hyderabad,India Post,TRK000088,Keyboard,1500,Paid,2026-11-23,2026-12-20,,Pending,0,Shipment is in transit,Other,2026-12-07
+ORD0089,CUST0089,Customer 089,,Delhi,Ecom Express,TRK000089,Smart Watch,1625,Paid,2026-11-24,2026-11-29,2026-11-28,Early,-1,No delay,Other,2026-12-07
+ORD0090,CUST0090,Customer 090,,Chennai,Blue Dart,TRK000090,Laptop,1750,COD,2026-11-25,2026-11-30,2026-11-28,Early,-2,No delay,Other,2026-12-07
+ORD0091,CUST0091,Customer 091,,Bangalore,DTDC,TRK000091,Mobile,1875,Paid,2026-11-26,2026-12-01,2026-11-30,Early,-1,No delay,Other,2026-12-07
+ORD0092,CUST0092,Customer 092,,Mumbai,Delhivery,TRK000092,Headphones,2000,Paid,2026-11-27,2026-12-02,2026-12-02,On-time,0,No delay,Other,2026-12-07
+ORD0093,CUST0093,Customer 093,,Hyderabad,India Post,TRK000093,Keyboard,2125,COD,2026-11-28,2026-12-03,2026-12-04,Delayed,1,Courier delivery capacity shortage,Courier Capacity,2026-12-07
+ORD0094,CUST0094,Customer 094,,Delhi,Ecom Express,TRK000094,Smart Watch,2250,Paid,2026-11-29,2026-12-04,2026-12-06,Delayed,2,Incorrect delivery address,Address Issue,2026-12-07
+ORD0095,CUST0095,Customer 095,,Chennai,Blue Dart,TRK000095,Laptop,2375,Paid,2026-11-30,2026-12-05,2026-12-08,Delayed,3,Warehouse processing delay,Warehouse Processing,2026-12-07
+ORD0096,CUST0096,Customer 096,,Bangalore,DTDC,TRK000096,Mobile,2500,COD,2026-12-01,2026-12-06,2026-12-09,Delayed,3,Product inventory shortage,Inventory Issue,2026-12-07
+ORD0097,CUST0097,Customer 097,,Mumbai,Delhivery,TRK000097,Headphones,2625,Paid,2026-12-02,2026-11-20,,Overdue,17,Customer unavailable during delivery,Customer Unavailable,2026-12-07
+ORD0098,CUST0098,Customer 098,,Hyderabad,India Post,TRK000098,Keyboard,2750,Paid,2026-12-03,2026-12-20,,Pending,0,Shipment is in transit,Other,2026-12-07
+ORD0099,CUST0099,Customer 099,,Delhi,Ecom Express,TRK000099,Smart Watch,2875,COD,2026-12-04,2026-12-09,2026-12-08,Early,-1,No delay,Other,2026-12-07
+ORD0100,CUST0100,Customer 100,,Chennai,Blue Dart,TRK000100,Laptop,3000,Paid,2026-11-15,2026-11-20,2026-11-18,Early,-2,No delay,Other,2026-12-07
+ORD0101,CUST0101,Customer 101,,Bangalore,DTDC,TRK000101,Mobile,3125,Paid,2026-11-16,2026-11-21,2026-11-20,Early,-1,No delay,Other,2026-12-07
+ORD0102,CUST0102,Customer 102,,Mumbai,Delhivery,TRK000102,Headphones,3250,COD,2026-11-17,2026-11-22,2026-11-22,On-time,0,No delay,Other,2026-12-07
+ORD0103,CUST0103,Customer 103,,Hyderabad,India Post,TRK000103,Keyboard,3375,Paid,2026-11-18,2026-11-23,2026-11-24,Delayed,1,Product inventory shortage,Inventory Issue,2026-12-07
+ORD0104,CUST0104,Customer 104,,Delhi,Ecom Express,TRK000104,Smart Watch,3500,Paid,2026-11-19,2026-11-24,2026-11-26,Delayed,2,Customer unavailable during delivery,Customer Unavailable,2026-12-07
+ORD0105,CUST0105,Customer 105,,Chennai,Blue Dart,TRK000105,Laptop,3625,COD,2026-11-20,2026-11-25,2026-11-28,Delayed,3,Heavy rain affected transportation,Weather,2026-12-07
+ORD0106,CUST0106,Customer 106,,Bangalore,DTDC,TRK000106,Mobile,3750,Paid,2026-11-21,2026-11-26,2026-11-29,Delayed,3,Traffic congestion on delivery route,Traffic,2026-12-07
+ORD0107,CUST0107,Customer 107,,Mumbai,Delhivery,TRK000107,Headphones,3875,Paid,2026-11-22,2026-11-20,,Overdue,17,Courier delivery capacity shortage,Courier Capacity,2026-12-07
+ORD0108,CUST0108,Customer 108,,Hyderabad,India Post,TRK000108,Keyboard,4000,COD,2026-11-23,2026-12-20,,Pending,0,Shipment is in transit,Other,2026-12-07
+ORD0109,CUST0109,Customer 109,,Delhi,Ecom Express,TRK000109,Smart Watch,4125,Paid,2026-11-24,2026-11-29,2026-11-28,Early,-1,No delay,Other,2026-12-07
+ORD0110,CUST0110,Customer 110,,Chennai,Blue Dart,TRK000110,Laptop,4250,Paid,2026-11-25,2026-11-30,2026-11-28,Early,-2,No delay,Other,2026-12-07
+ORD0111,CUST0111,Customer 111,,Bangalore,DTDC,TRK000111,Mobile,4375,COD,2026-11-26,2026-12-01,2026-11-30,Early,-1,No delay,Other,2026-12-07
+ORD0112,CUST0112,Customer 112,,Mumbai,Delhivery,TRK000112,Headphones,4500,Paid,2026-11-27,2026-12-02,2026-12-02,On-time,0,No delay,Other,2026-12-07
+ORD0113,CUST0113,Customer 113,,Hyderabad,India Post,TRK000113,Keyboard,4625,Paid,2026-11-28,2026-12-03,2026-12-04,Delayed,1,Traffic congestion on delivery route,Traffic,2026-12-07
+ORD0114,CUST0114,Customer 114,,Delhi,Ecom Express,TRK000114,Smart Watch,4750,COD,2026-11-29,2026-12-04,2026-12-06,Delayed,2,Courier delivery capacity shortage,Courier Capacity,2026-12-07
+ORD0115,CUST0115,Customer 115,,Chennai,Blue Dart,TRK000115,Laptop,4875,Paid,2026-11-30,2026-12-05,2026-12-08,Delayed,3,Incorrect delivery address,Address Issue,2026-12-07
+ORD0116,CUST0116,Customer 116,,Bangalore,DTDC,TRK000116,Mobile,5000,Paid,2026-12-01,2026-12-06,2026-12-09,Delayed,3,Warehouse processing delay,Warehouse Processing,2026-12-07
+ORD0117,CUST0117,Customer 117,,Mumbai,Delhivery,TRK000117,Headphones,5125,COD,2026-12-02,2026-11-20,,Overdue,17,Product inventory shortage,Inventory Issue,2026-12-07
+ORD0118,CUST0118,Customer 118,,Hyderabad,India Post,TRK000118,Keyboard,5250,Paid,2026-12-03,2026-12-20,,Pending,0,Shipment is in transit,Other,2026-12-07
+ORD0119,CUST0119,Customer 119,,Delhi,Ecom Express,TRK000119,Smart Watch,5375,Paid,2026-12-04,2026-12-09,2026-12-08,Early,-1,No delay,Other,2026-12-07
+ORD0120,CUST0120,Customer 120,,Chennai,Blue Dart,TRK000120,Laptop,5500,COD,2026-11-15,2026-11-20,2026-11-18,Early,-2,No delay,Other,2026-12-07
+ORD0121,CUST0121,Customer 121,,Bangalore,DTDC,TRK000121,Mobile,5625,Paid,2026-11-16,2026-11-21,2026-11-20,Early,-1,No delay,Other,2026-12-07
+ORD0122,CUST0122,Customer 122,,Mumbai,Delhivery,TRK000122,Headphones,5750,Paid,2026-11-17,2026-11-22,2026-11-22,On-time,0,No delay,Other,2026-12-07
+ORD0123,CUST0123,Customer 123,,Hyderabad,India Post,TRK000123,Keyboard,5875,COD,2026-11-18,2026-11-23,2026-11-24,Delayed,1,Warehouse processing delay,Warehouse Processing,2026-12-07
+ORD0124,CUST0124,Customer 124,,Delhi,Ecom Express,TRK000124,Smart Watch,6000,Paid,2026-11-19,2026-11-24,2026-11-26,Delayed,2,Product inventory shortage,Inventory Issue,2026-12-07
+ORD0125,CUST0125,Customer 125,,Chennai,Blue Dart,TRK000125,Laptop,6125,Paid,2026-11-20,2026-11-25,2026-11-28,Delayed,3,Customer unavailable during delivery,Customer Unavailable,2026-12-07
+ORD0126,CUST0126,Customer 126,,Bangalore,DTDC,TRK000126,Mobile,6250,COD,2026-11-21,2026-11-26,2026-11-29,Delayed,3,Heavy rain affected transportation,Weather,2026-12-07
+ORD0127,CUST0127,Customer 127,,Mumbai,Delhivery,TRK000127,Headphones,6375,Paid,2026-11-22,2026-11-20,,Overdue,17,Traffic congestion on delivery route,Traffic,2026-12-07
+ORD0128,CUST0128,Customer 128,,Hyderabad,India Post,TRK000128,Keyboard,6500,Paid,2026-11-23,2026-12-20,,Pending,0,Shipment is in transit,Other,2026-12-07
+ORD0129,CUST0129,Customer 129,,Delhi,Ecom Express,TRK000129,Smart Watch,6625,COD,2026-11-24,2026-11-29,2026-11-28,Early,-1,No delay,Other,2026-12-07
+ORD0130,CUST0130,Customer 130,,Chennai,Blue Dart,TRK000130,Laptop,6750,Paid,2026-11-25,2026-11-30,2026-11-28,Early,-2,No delay,Other,2026-12-07
+ORD0131,CUST0131,Customer 131,,Bangalore,DTDC,TRK000131,Mobile,6875,Paid,2026-11-26,2026-12-01,2026-11-30,Early,-1,No delay,Other,2026-12-07
+ORD0132,CUST0132,Customer 132,,Mumbai,Delhivery,TRK000132,Headphones,7000,COD,2026-11-27,2026-12-02,2026-12-02,On-time,0,No delay,Other,2026-12-07
+ORD0133,CUST0133,Customer 133,,Hyderabad,India Post,TRK000133,Keyboard,7125,Paid,2026-11-28,2026-12-03,2026-12-04,Delayed,1,Heavy rain affected transportation,Weather,2026-12-07
+ORD0134,CUST0134,Customer 134,,Delhi,Ecom Express,TRK000134,Smart Watch,7250,Paid,2026-11-29,2026-12-04,2026-12-06,Delayed,2,Traffic congestion on delivery route,Traffic,2026-12-07
+ORD0135,CUST0135,Customer 135,,Chennai,Blue Dart,TRK000135,Laptop,7375,COD,2026-11-30,2026-12-05,2026-12-08,Delayed,3,Courier delivery capacity shortage,Courier Capacity,2026-12-07
+ORD0136,CUST0136,Customer 136,,Bangalore,DTDC,TRK000136,Mobile,7500,Paid,2026-12-01,2026-12-06,2026-12-09,Delayed,3,Incorrect delivery address,Address Issue,2026-12-07
+ORD0137,CUST0137,Customer 137,,Mumbai,Delhivery,TRK000137,Headphones,7625,Paid,2026-12-02,2026-11-20,,Overdue,17,Warehouse processing delay,Warehouse Processing,2026-12-07
+ORD0138,CUST0138,Customer 138,,Hyderabad,India Post,TRK000138,Keyboard,7750,COD,2026-12-03,2026-12-20,,Pending,0,Shipment is in transit,Other,2026-12-07
+ORD0139,CUST0139,Customer 139,,Delhi,Ecom Express,TRK000139,Smart Watch,7875,Paid,2026-12-04,2026-12-09,2026-12-08,Early,-1,No delay,Other,2026-12-07
+ORD0140,CUST0140,Customer 140,,Chennai,Blue Dart,TRK000140,Laptop,8000,Paid,2026-11-15,2026-11-20,2026-11-18,Early,-2,No delay,Other,2026-12-07

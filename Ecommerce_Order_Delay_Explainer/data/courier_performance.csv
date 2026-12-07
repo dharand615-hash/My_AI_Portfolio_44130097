@@ -1,0 +1,6 @@
+courier,total_orders,delivered_orders,delayed_orders,overdue_orders,pending_orders,delay_rate_percent
+Blue Dart,28,28,14,0,0,50.0
+DTDC,28,28,14,0,0,50.0
+Delhivery,28,14,0,14,0,0.0
+Ecom Express,28,28,14,0,0,50.0
+India Post,28,14,14,0,14,100.0
